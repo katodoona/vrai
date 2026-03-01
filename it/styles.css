@@ -1,0 +1,366 @@
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #ffffff;
+    padding: 18px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 120px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #4CAF50;
+}
+
+/* ================= HERO ================= */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url('image/img5.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+/* ================= SERVICES ================= */
+.services-container {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.service-card {
+    display: flex;
+    align-items: stretch;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.07);
+    transition: 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+
+.service-card img {
+    width: 350px;
+    object-fit: cover;
+}
+
+.service-content {
+    padding: 45px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.service-content h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.service-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4CAF50;
+    margin-bottom: 25px;
+}
+
+.book-btn {
+    align-self: flex-start;
+    padding: 14px 35px;
+    background: linear-gradient(45deg, #4CAF50, #43a047);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.book-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(76,175,80,0.4);
+}
+
+/* ================= RESERVATION SECTION ================= */
+.reservation-section {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url('image/reserve.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+}
+
+.reservation-section h2 {
+    font-size: 36px;
+    margin-bottom: 60px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.step {
+    max-width: 280px;
+}
+
+.step-number {
+    background: linear-gradient(45deg, #4CAF50, #43a047);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 25px;
+    font-weight: bold;
+}
+
+/* ================= PRENOTA PAGE ================= */
+.booking-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("image/reserve.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.booking-card {
+    background: #ffffff;
+    padding: 50px 45px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.25);
+    animation: fadeInUp 0.8s ease;
+}
+
+.booking-card h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.booking-card .subtitle {
+    text-align: center;
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.booking-card input,
+.booking-card select,
+.booking-card textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: 0.3s;
+    background: #fafafa;
+}
+
+.booking-card input:focus,
+.booking-card select:focus,
+.booking-card textarea:focus {
+    border-color: #4CAF50;
+    background: #fff;
+    outline: none;
+    box-shadow: 0 0 10px rgba(76,175,80,0.2);
+}
+
+.booking-card button {
+    width: 100%;
+    padding: 16px;
+    border-radius: 50px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #4CAF50, #43a047);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+.booking-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(76,175,80,0.4);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #111;
+    color: #ddd;
+    padding: 60px 20px;
+    margin-top: 100px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 20px;
+}
+
+.footer-section h4 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 8px;
+}
+
+.footer-section a {
+    display: block;
+    text-decoration: none;
+    color: #ccc;
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #4CAF50;
+}
+
+#copyright {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+
+    .service-card {
+        flex-direction: column;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .service-content {
+        padding: 30px;
+        text-align: center;
+    }
+
+    .book-btn {
+        align-self: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .booking-card {
+        padding: 35px 25px;
+    }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenota il tuo Relax</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<section class="booking-section">
+
+    <div class="booking-card">
+        <h2>Prenota il tuo momento di benessere</h2>
+        <p class="subtitle">
+            Compila il modulo e conferma direttamente su WhatsApp
+        </p>
+
+        <form id="bookingForm">
+
+            <input type="text" id="nome" placeholder="Il tuo nome" required>
+
+            <select id="servizio" required>
+                <option value="">Seleziona un servizio</option>
+                <option value="Massaggio con Olio Aromatico">Massaggio con Olio Aromatico</option>
+                <option value="Massaggio con Pietre Calde">Massaggio con Pietre Calde</option>
+                <option value="Riflessologia Plantare">Riflessologia Plantare</option>
+                <option value="Massaggio Tantrico">Massaggio Tantrico</option>
+                <option value="Massaggio Tantrico">Massaggio crânien</option>
+                <option value="Massaggio Tantrico">Massaggio con Sacchetti di Erbe</option>
+                <option value="Massaggio Tantrico">Massaggio Sensuale Classico</option>
+                <option value="Massaggio Tantrico">Massaggio d’Armonia</option>
+                <option value="Massaggio Tantrico">Pranzo / Cena Romantica</option>
+            </select>
+
+            <input type="date" id="data" required>
+            <input type="time" id="ora" required>
+
+            <textarea id="messaggio" placeholder="Messaggio (opzionale)"></textarea>
+
+            <button type="submit">PRENOTA SU WHATSAPP</button>
+
+        </form>
+    </div>
+
+</section>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const nome = document.getElementById("nome").value.trim();
+    const servizio = document.getElementById("servizio").value;
+    const data = document.getElementById("data").value;
+    const ora = document.getElementById("ora").value;
+    const messaggio = document.getElementById("messaggio").value.trim();
+
+    const telefono = "393505753263";
+
+    const testo = 
+`Nuova prenotazione:
+Nome: ${nome}
+Servizio: ${servizio}
+Data: ${data}
+Ora: ${ora}
+Messaggio: ${messaggio}`;
+
+    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(testo)}`;
+
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>

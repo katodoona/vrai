@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Nostri Servizi</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .services-container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .service-card {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-card img {
+            width: 350px;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .service-content {
+            padding: 40px;
+            flex: 1;
+        }
+
+        .service-content h3 {
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        .service-content p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #4CAF50;
+        }
+
+        .book-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .book-btn:hover {
+            background-color: #388e3c;
+        }
+
+        @media (max-width: 900px) {
+            .service-card {
+                flex-direction: column;
+            }
+
+            .service-card img {
+                width: 100%;
+                height: 250px;
+            }
+
+            .service-content {
+                padding: 25px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">
+            <img src="image/logo.png" alt="Logo Relax">
+        </div>
+        <ul class="menu">
+            <li><a href="reserver.html">Contatto</a></li>
+        </ul>
+    </div>
+</header>
+
+
+<div class="services-container">
+
+    <!-- SERVICE 1 -->
+    <div class="service-card">
+        <img src="image/aroma.jpg" alt="Massaggio con olio aromatico">
+        <div class="service-content">
+            <h3>Massaggio con Olio Aromatico</h3>
+<p>
+Un massaggio avvolgente con oli essenziali selezionati per sciogliere le tensioni,
+ridurre lo stress e rigenerare corpo e mente. I movimenti lenti e profondi favoriscono
+la circolazione, rilassano i muscoli e creano una sensazione immediata di benessere.
+Perfetto per chi desidera staccare completamente dalla routine quotidiana.
+</p>            <div class="price">250€ • 1h30</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+
+    <!-- SERVICE 2 -->
+    <div class="service-card">
+        <img src="image/stone.jpeg" alt="Massaggio con pietre calde">
+        <div class="service-content">
+            <h3>Massaggio con Pietre Calde</h3>
+<p>
+Le pietre vulcaniche riscaldate vengono posizionate sui punti energetici del corpo
+per sciogliere le tensioni profonde. Il calore penetra nei muscoli, migliora la
+circolazione sanguigna e dona una sensazione intensa di rilassamento.
+Ideale per chi soffre di stress, rigidità muscolare o affaticamento.
+</p>            <div class="price">200€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+
+    <!-- SERVICE 3 -->
+    <div class="service-card">
+        <img src="image/reflex.jpeg" alt="Riflessologia">
+        <div class="service-content">
+            <h3>Riflessologia Plantare</h3>
+<p>
+Attraverso una pressione mirata sui punti riflessi del piede,
+questo trattamento stimola gli organi interni e riequilibra
+l’energia del corpo. Aiuta a migliorare la qualità del sonno,
+ridurre lo stress e favorire un benessere generale profondo e naturale.
+</p>            <div class="price">300€ • 2h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+
+    <!-- SERVICE 4 -->
+    <div class="service-card">
+        <img src="image/tantrique.webp" alt="Massaggio tantrico">
+        <div class="service-content">
+            <h3>Massaggio Tantrico</h3>
+<p>
+Un’esperienza sensoriale intensa che unisce rilassamento profondo,
+connessione energetica e consapevolezza del proprio corpo.
+I movimenti armoniosi e avvolgenti stimolano i sensi,
+liberano le tensioni emotive e regalano un momento unico di
+abbandono e piacere raffinato.
+</p>            <div class="price">200€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+     <div class="service-card">
+        <img src="image/head.jpeg" alt="Massaggio crânien">
+        <div class="service-content">
+            <h3>Massaggio Craniale</h3>
+<p>
+Un trattamento mirato su testa, collo e spalle per eliminare tensioni,
+mal di testa e stress accumulato. Le manovre delicate migliorano la
+circolazione e favoriscono una sensazione immediata di leggerezza mentale
+e profondo rilassamento.
+</p>            <div class="price">200€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+     <div class="service-card">
+        <img src="image/herbal.jpeg" alt="Massaggio con Sacchetti di Erbe">
+        <div class="service-content">
+            <h3>Massaggio con Sacchetti di Erbe</h3>
+<p>
+Sacchetti caldi riempiti con erbe naturali e oli essenziali vengono
+applicati sul corpo per un effetto rilassante e detossinante.
+Il calore combinato con le proprietà delle erbe aiuta a sciogliere
+le tensioni e stimolare la circolazione energetica.
+</p>            <div class="price">200€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+     <div class="service-card">
+        <img src="image/sensuel.webp" alt="Massaggio Sensuale Classico">
+        <div class="service-content">
+            <h3>Massaggio Sensuale Classico</h3>
+<p>
+Un massaggio lento e coinvolgente che valorizza la sensibilità della pelle
+e il piacere del contatto. I movimenti fluidi e delicati creano un’atmosfera
+intima e rilassante, perfetta per chi desidera un’esperienza raffinata e
+totalmente avvolgente.
+</p>            <div class="price">250€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+     <div class="service-card">
+        <img src="image/harmonie.webp" alt="Massaggio d’Armonia">
+        <div class="service-content">
+            <h3>Massaggio d’Armonia</h3>
+<p>
+Un percorso rilassante pensato per riportare equilibrio tra corpo e mente.
+Attraverso movimenti dolci e armoniosi, favorisce il rilascio delle tensioni
+e una profonda sensazione di pace interiore.
+Un’esperienza ideale per ritrovare serenità ed energia positiva.
+</p>           <div class="price">200€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+     <div class="service-card">
+        <img src="image/diner.webp" alt="Pranzo / Cena Romantica">
+        <div class="service-content">
+            <h3>Pranzo / Cena Romantica</h3>
+<p>
+Un incontro esclusivo in un’atmosfera elegante e riservata.
+Un momento di condivisione raffinata, dove il tempo rallenta
+e l’attenzione è dedicata completamente al piacere della compagnia
+e alla qualità dell’esperienza.
+</p>            <div class="price">300€ • 1h</div>
+            <a href="reserver.html" class="book-btn">PRENOTA ORA</a>
+        </div>
+    </div>
+
+</div>
+
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h4>Relax</h4>
+            <p>15 anni di esperienza nel benessere di alta qualità.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Link Utili</h4>
+            <a href="#">Privacy</a>
+            <a href="#">Condizioni</a>
+        </div>
+
+        <div class="footer-section logo-section">
+            <img src="image/logo-noir.png" alt="Logo Relax">
+        </div>
+    </div>
+
+    <p id="copyright">
+        © 2010 - 2024 Relax Massage
+    </p>
+</footer>
+
+</body>
+</html>
